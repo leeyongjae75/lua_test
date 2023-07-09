@@ -1,7 +1,7 @@
 input = 5
 pStr = "5!="
 
-
+ver2
 while input > 0 do
     pStr = pStr..input
     
