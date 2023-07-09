@@ -1,6 +1,8 @@
 input = 65
 pStr = "5!="
 
+# main
+
 
 while input > 0 do
     pStr = pStr..input
