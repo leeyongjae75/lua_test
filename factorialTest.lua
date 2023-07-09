@@ -1,7 +1,12 @@
 input = 5
 pStr = "5!="
 
-ver2
+
+
+function ver2()
+    print("ver2")
+end
+
 while input > 0 do
     pStr = pStr..input
     
@@ -13,12 +18,7 @@ while input > 0 do
     input = input -1
 end
 
-
-
 -- print(pStr)
-
-
-
 
 input = 5
 for i = input, 1, -1 do
