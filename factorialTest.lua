@@ -1,4 +1,4 @@
-input = 5
+-- input = 5  0709
 pStr = "5!="
 
 
