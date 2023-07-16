@@ -3,8 +3,6 @@
 --0709
 pStr = "5!="
 
---0716
-nice
 
 while input > 0 do
     pStr = pStr..input
