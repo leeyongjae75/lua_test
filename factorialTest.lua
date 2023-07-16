@@ -149,7 +149,7 @@ function Company()
 end
 
 function FullTimeMode()
-    print("오 늘 도 주 근 모드입니다... 집 에 가 서 와우하긴 다 틀렸습니다 ㅠ_ㅠ")
+    print("오 늘 도 주 근 모드입니다... 홈 에 가 서 와우하긴 다 틀렸습니다 ㅠ_ㅠ")
 end
 
 Home()
