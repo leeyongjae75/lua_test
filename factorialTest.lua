@@ -39,3 +39,8 @@ end
 exTable = {x=10, y=20};
 
 print(exTable[1])
+
+
+
+
+0716 nice to meet you
