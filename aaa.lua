@@ -31,3 +31,5 @@ s3 = string.sub(2)
 print(s3)
 
 print(string.len(s))
+
+sss = "new world"
